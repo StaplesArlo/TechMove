@@ -1,0 +1,149 @@
+@TechMove.API_HostAddress = http://localhost:7233
+
+### Get all contracts
+GET {{TechMove.API_HostAddress}}/api/Contract
+Accept: application/json
+
+### Get contract by id
+GET {{TechMove.API_HostAddress}}/api/Contract/1
+Accept: application/json
+
+### Create new contract (Admin only)
+POST {{TechMove.API_HostAddress}}/api/Contract
+Content-Type: application/json
+
+{
+  "clientID": 1,
+  "startDate": "2025-01-01T00:00:00",
+  "endDate": "2026-01-01T00:00:00",
+  "serviceLevel": "Premium"
+}
+
+### Sign contract (Client uploads PDF)
+POST {{TechMove.API_HostAddress}}/api/Contract/1/sign
+Content-Type: multipart/form-data; boundary=----WebKitFormBoundary
+
+------WebKitFormBoundary
+Content-Disposition: form-data; name="file"; filename="contract.pdf"
+Content-Type: application/pdf
+
+< ./contract.pdf
+------WebKitFormBoundary--
+
+### View contract PDF
+GET {{TechMove.API_HostAddress}}/api/Contract/1/view
+Accept: application/pdf
+
+### Update contract status (Admin only)
+PATCH {{TechMove.API_HostAddress}}/api/Contract/1/status
+Content-Type: application/json
+
+{
+  "status": "Active"
+}
+
+### Delete contract (Admin only)
+DELETE {{TechMove.API_HostAddress}}/api/Contract/1
+
+### Get all service requests
+GET {{TechMove.API_HostAddress}}/api/ServiceRequest
+Accept: application/json
+
+### Get service request by id
+GET {{TechMove.API_HostAddress}}/api/ServiceRequest/1
+Accept: application/json
+
+### Get service requests by contract
+GET {{TechMove.API_HostAddress}}/api/ServiceRequest/by-contract/1
+Accept: application/json
+
+### Create service request
+POST {{TechMove.API_HostAddress}}/api/ServiceRequest
+Content-Type: application/json
+
+{
+  "contractID": 1,
+  "description": "Test service request",
+  "cost": 100.00
+}
+
+### Update service request status
+PATCH {{TechMove.API_HostAddress}}/api/ServiceRequest/1/status
+Content-Type: application/json
+
+{
+  "status": "InProgress"
+}
+
+### Cancel service request
+POST {{TechMove.API_HostAddress}}/api/ServiceRequest/1/cancel
+Content-Type: application/json
+
+{}
+
+### Delete service request
+DELETE {{TechMove.API_HostAddress}}/api/ServiceRequest/1
+
+### Login
+POST {{TechMove.API_HostAddress}}/Auth/Login
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "pass123"
+}
+
+### Get all users (Admin only)
+GET {{TechMove.API_HostAddress}}/api/Auth/users
+Accept: application/json
+
+### Get user by id
+GET {{TechMove.API_HostAddress}}/api/Auth/users/1
+Accept: application/json
+
+### Get all clients
+GET {{TechMove.API_HostAddress}}/api/Client
+Accept: application/json
+
+### Get client by id
+GET {{TechMove.API_HostAddress}}/api/Client/1
+Accept: application/json
+
+### Create client
+POST {{TechMove.API_HostAddress}}/api/Client
+Content-Type: application/json
+
+{
+  "name": "New Client",
+  "email": "client@example.com",
+  "phone": "123-456-7890",
+  "region": "North America"
+}
+
+### Update client
+PUT {{TechMove.API_HostAddress}}/api/Client/1
+Content-Type: application/json
+
+{
+  "name": "Updated Client Name",
+  "region": "EMEA"
+}
+
+### Delete client
+DELETE {{TechMove.API_HostAddress}}/api/Client/1
+
+### Get service request summary stats
+GET {{TechMove.API_HostAddress}}/api/ServiceRequest/summary
+Accept: application/json
+
+### Get total cost for contract
+GET {{TechMove.API_HostAddress}}/api/ServiceRequest/by-contract/1/total-cost
+Accept: application/json
+
+### Get expiring contracts
+GET {{TechMove.API_HostAddress}}/api/Contract/expiring?daysThreshold=30
+Accept: application/json
+
+### Check if contract can create service request
+GET {{TechMove.API_HostAddress}}/api/Contract/1/can-create-request
+Accept: application/json

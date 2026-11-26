@@ -1,0 +1,39 @@
+@model IEnumerable<TechMove.Shared.Dtos.ClientDto>
+
+@{
+    ViewData["Title"] = "Clients";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1>@ViewData["Title"]</h1>
+    <a asp-action="CreateClient" class="btn btn-success">Create New Client</a>
+</div>
+
+<table class="table table-hover">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Phone</th>
+            <th>Email</th>
+            <th>Region</th>
+            <th>Partnered Since</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Name</td>
+                <td>@item.Phone</td>
+                <td>@item.Email</td>
+                <td>@item.Region</td>
+                <td>@item.CreatedAt.ToShortDateString()</td>
+                <td>
+                    <a asp-action="ClientDetails" asp-route-id="@item.ClientID" class="btn btn-sm btn-primary">Details</a>
+                    <a asp-action="EditClient" asp-route-id="@item.ClientID" class="btn btn-sm btn-warning">Edit</a>
+                    <a asp-action="RemoveClient" asp-route-id="@item.ClientID" class="btn btn-sm btn-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

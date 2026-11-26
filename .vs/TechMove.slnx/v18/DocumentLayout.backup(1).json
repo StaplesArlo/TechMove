@@ -1,0 +1,285 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AF74ECCB-FE2A-895C-0525-2047D61BEA8F}|TechMove.API\\TechMove.API.csproj|c:\\users\\arlo\\onedrive - advtech ltd\\third year\\3a_prog7311\\prog7311_poe_st10404431\\techmove.api\\interfaces\\iservicerequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF74ECCB-FE2A-895C-0525-2047D61BEA8F}|TechMove.API\\TechMove.API.csproj|solutionrelative:techmove.api\\interfaces\\iservicerequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1042038B-97EB-4724-9D22-20BC228BDE5A}|TechMove.Shared\\TechMove.Shared.csproj|c:\\users\\arlo\\onedrive - advtech ltd\\third year\\3a_prog7311\\prog7311_poe_st10404431\\techmove.shared\\dtos\\clientdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1042038B-97EB-4724-9D22-20BC228BDE5A}|TechMove.Shared\\TechMove.Shared.csproj|solutionrelative:techmove.shared\\dtos\\clientdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF74ECCB-FE2A-895C-0525-2047D61BEA8F}|TechMove.API\\TechMove.API.csproj|c:\\users\\arlo\\onedrive - advtech ltd\\third year\\3a_prog7311\\prog7311_poe_st10404431\\techmove.api\\interfaces\\iclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF74ECCB-FE2A-895C-0525-2047D61BEA8F}|TechMove.API\\TechMove.API.csproj|solutionrelative:techmove.api\\interfaces\\iclientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77073E36-E873-753E-FE3E-D15ABCDF0453}|TechMove.Web\\TechMove.Web.csproj|c:\\users\\arlo\\onedrive - advtech ltd\\third year\\3a_prog7311\\prog7311_poe_st10404431\\techmove.web\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{77073E36-E873-753E-FE3E-D15ABCDF0453}|TechMove.Web\\TechMove.Web.csproj|solutionrelative:techmove.web\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF74ECCB-FE2A-895C-0525-2047D61BEA8F}|TechMove.API\\TechMove.API.csproj|c:\\users\\arlo\\onedrive - advtech ltd\\third year\\3a_prog7311\\prog7311_poe_st10404431\\techmove.api\\services\\servicerequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF74ECCB-FE2A-895C-0525-2047D61BEA8F}|TechMove.API\\TechMove.API.csproj|solutionrelative:techmove.api\\services\\servicerequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1042038B-97EB-4724-9D22-20BC228BDE5A}|TechMove.Shared\\TechMove.Shared.csproj|c:\\users\\arlo\\onedrive - advtech ltd\\third year\\3a_prog7311\\prog7311_poe_st10404431\\techmove.shared\\helpers\\filterhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1042038B-97EB-4724-9D22-20BC228BDE5A}|TechMove.Shared\\TechMove.Shared.csproj|solutionrelative:techmove.shared\\helpers\\filterhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1042038B-97EB-4724-9D22-20BC228BDE5A}|TechMove.Shared\\TechMove.Shared.csproj|c:\\users\\arlo\\onedrive - advtech ltd\\third year\\3a_prog7311\\prog7311_poe_st10404431\\techmove.shared\\dtos\\servicerequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1042038B-97EB-4724-9D22-20BC228BDE5A}|TechMove.Shared\\TechMove.Shared.csproj|solutionrelative:techmove.shared\\dtos\\servicerequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF74ECCB-FE2A-895C-0525-2047D61BEA8F}|TechMove.API\\TechMove.API.csproj|c:\\users\\arlo\\onedrive - advtech ltd\\third year\\3a_prog7311\\prog7311_poe_st10404431\\techmove.api\\services\\clientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF74ECCB-FE2A-895C-0525-2047D61BEA8F}|TechMove.API\\TechMove.API.csproj|solutionrelative:techmove.api\\services\\clientservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF74ECCB-FE2A-895C-0525-2047D61BEA8F}|TechMove.API\\TechMove.API.csproj|c:\\users\\arlo\\onedrive - advtech ltd\\third year\\3a_prog7311\\prog7311_poe_st10404431\\techmove.api\\controllers\\servicerequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF74ECCB-FE2A-895C-0525-2047D61BEA8F}|TechMove.API\\TechMove.API.csproj|solutionrelative:techmove.api\\controllers\\servicerequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF74ECCB-FE2A-895C-0525-2047D61BEA8F}|TechMove.API\\TechMove.API.csproj|c:\\users\\arlo\\onedrive - advtech ltd\\third year\\3a_prog7311\\prog7311_poe_st10404431\\techmove.api\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF74ECCB-FE2A-895C-0525-2047D61BEA8F}|TechMove.API\\TechMove.API.csproj|solutionrelative:techmove.api\\controllers\\clientcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF74ECCB-FE2A-895C-0525-2047D61BEA8F}|TechMove.API\\TechMove.API.csproj|c:\\users\\arlo\\onedrive - advtech ltd\\third year\\3a_prog7311\\prog7311_poe_st10404431\\techmove.api\\interfaces\\icontractservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF74ECCB-FE2A-895C-0525-2047D61BEA8F}|TechMove.API\\TechMove.API.csproj|solutionrelative:techmove.api\\interfaces\\icontractservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AF74ECCB-FE2A-895C-0525-2047D61BEA8F}|TechMove.API\\TechMove.API.csproj|c:\\users\\arlo\\onedrive - advtech ltd\\third year\\3a_prog7311\\prog7311_poe_st10404431\\techmove.api\\services\\contractservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF74ECCB-FE2A-895C-0525-2047D61BEA8F}|TechMove.API\\TechMove.API.csproj|solutionrelative:techmove.api\\services\\contractservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1042038B-97EB-4724-9D22-20BC228BDE5A}|TechMove.Shared\\TechMove.Shared.csproj|c:\\users\\arlo\\onedrive - advtech ltd\\third year\\3a_prog7311\\prog7311_poe_st10404431\\techmove.shared\\dtos\\contractdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1042038B-97EB-4724-9D22-20BC228BDE5A}|TechMove.Shared\\TechMove.Shared.csproj|solutionrelative:techmove.shared\\dtos\\contractdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IServiceRequestService.cs",
+              "DocumentMoniker": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.API\\Interfaces\\IServiceRequestService.cs",
+              "RelativeDocumentMoniker": "TechMove.API\\Interfaces\\IServiceRequestService.cs",
+              "ToolTip": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.API\\Interfaces\\IServiceRequestService.cs",
+              "RelativeToolTip": "TechMove.API\\Interfaces\\IServiceRequestService.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwBAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T12:19:04.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ServiceRequestController.cs",
+              "DocumentMoniker": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.API\\Controllers\\ServiceRequestController.cs",
+              "RelativeDocumentMoniker": "TechMove.API\\Controllers\\ServiceRequestController.cs",
+              "ToolTip": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.API\\Controllers\\ServiceRequestController.cs",
+              "RelativeToolTip": "TechMove.API\\Controllers\\ServiceRequestController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAQwE8AAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T12:18:26.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ServiceRequestService.cs",
+              "DocumentMoniker": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.API\\Services\\ServiceRequestService.cs",
+              "RelativeDocumentMoniker": "TechMove.API\\Services\\ServiceRequestService.cs",
+              "ToolTip": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.API\\Services\\ServiceRequestService.cs",
+              "RelativeToolTip": "TechMove.API\\Services\\ServiceRequestService.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAAwGMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T12:18:02.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClientDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.Shared\\Dtos\\ClientDtos.cs",
+              "RelativeDocumentMoniker": "TechMove.Shared\\Dtos\\ClientDtos.cs",
+              "ToolTip": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.Shared\\Dtos\\ClientDtos.cs",
+              "RelativeToolTip": "TechMove.Shared\\Dtos\\ClientDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T12:03:27.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IClientService.cs",
+              "DocumentMoniker": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.API\\Interfaces\\IClientService.cs",
+              "RelativeDocumentMoniker": "TechMove.API\\Interfaces\\IClientService.cs",
+              "ToolTip": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.API\\Interfaces\\IClientService.cs",
+              "RelativeToolTip": "TechMove.API\\Interfaces\\IClientService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T12:16:26.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.Web\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "TechMove.Web\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.Web\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "TechMove.Web\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-08T19:45:05.906Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClientService.cs",
+              "DocumentMoniker": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.API\\Services\\ClientService.cs",
+              "RelativeDocumentMoniker": "TechMove.API\\Services\\ClientService.cs",
+              "ToolTip": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.API\\Services\\ClientService.cs",
+              "RelativeToolTip": "TechMove.API\\Services\\ClientService.cs",
+              "ViewState": "AgIAAMoAAAAAAAAAAADwvwkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T12:19:12.139Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FilterHelper.cs",
+              "DocumentMoniker": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.Shared\\Helpers\\FilterHelper.cs",
+              "RelativeDocumentMoniker": "TechMove.Shared\\Helpers\\FilterHelper.cs",
+              "ToolTip": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.Shared\\Helpers\\FilterHelper.cs",
+              "RelativeToolTip": "TechMove.Shared\\Helpers\\FilterHelper.cs",
+              "ViewState": "AgIAALkAAAAAAAAAAAAzwMkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T12:17:27.32Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ClientController.cs",
+              "DocumentMoniker": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.API\\Controllers\\ClientController.cs",
+              "RelativeDocumentMoniker": "TechMove.API\\Controllers\\ClientController.cs",
+              "ToolTip": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.API\\Controllers\\ClientController.cs",
+              "RelativeToolTip": "TechMove.API\\Controllers\\ClientController.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAwF4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T12:13:28.672Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ContractService.cs",
+              "DocumentMoniker": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.API\\Services\\ContractService.cs",
+              "RelativeDocumentMoniker": "TechMove.API\\Services\\ContractService.cs",
+              "ToolTip": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.API\\Services\\ContractService.cs",
+              "RelativeToolTip": "TechMove.API\\Services\\ContractService.cs",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAgwPkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T12:02:36.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IContractService.cs",
+              "DocumentMoniker": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.API\\Interfaces\\IContractService.cs",
+              "RelativeDocumentMoniker": "TechMove.API\\Interfaces\\IContractService.cs",
+              "ToolTip": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.API\\Interfaces\\IContractService.cs",
+              "RelativeToolTip": "TechMove.API\\Interfaces\\IContractService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T12:02:23.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ContractDto.cs",
+              "DocumentMoniker": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.Shared\\Dtos\\ContractDto.cs",
+              "RelativeDocumentMoniker": "TechMove.Shared\\Dtos\\ContractDto.cs",
+              "ToolTip": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.Shared\\Dtos\\ContractDto.cs",
+              "RelativeToolTip": "TechMove.Shared\\Dtos\\ContractDto.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAuwB8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T12:02:10.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ServiceRequestDto.cs",
+              "DocumentMoniker": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.Shared\\Dtos\\ServiceRequestDto.cs",
+              "RelativeDocumentMoniker": "TechMove.Shared\\Dtos\\ServiceRequestDto.cs",
+              "ToolTip": "C:\\Users\\Arlo\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.Shared\\Dtos\\ServiceRequestDto.cs",
+              "RelativeToolTip": "TechMove.Shared\\Dtos\\ServiceRequestDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA3wCcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-08T12:01:11.559Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

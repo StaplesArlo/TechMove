@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="TechMove.API/TechMove.API.csproj" />
+  <Project Path="TechMove.Shared/TechMove.Shared.csproj" />
+  <Project Path="TechMove.Tests/TechMove.Tests.csproj" />
+  <Project Path="TechMove.Web/TechMove.Web.csproj">
+    <BuildDependency Project="TechMove.API/TechMove.API.csproj" />
+  </Project>
+</Solution>

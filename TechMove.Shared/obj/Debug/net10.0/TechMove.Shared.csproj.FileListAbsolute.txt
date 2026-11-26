@@ -1,0 +1,36 @@
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\bin\Debug\net10.0\TechMove.Shared.deps.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\bin\Debug\net10.0\TechMove.Shared.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\bin\Debug\net10.0\TechMove.Shared.pdb
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.AssemblyInfoInputs.cache
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.AssemblyInfo.cs
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.csproj.CoreCompileInputs.cache
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.sourcelink.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\obj\Debug\net10.0\refint\TechMove.Shared.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.pdb
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\obj\Debug\net10.0\ref\TechMove.Shared.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Shared\bin\Debug\net10.0\TechMove.Shared.deps.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Shared\bin\Debug\net10.0\TechMove.Shared.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Shared\bin\Debug\net10.0\TechMove.Shared.pdb
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.AssemblyInfoInputs.cache
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.AssemblyInfo.cs
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.csproj.CoreCompileInputs.cache
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.sourcelink.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Shared\obj\Debug\net10.0\refint\TechMove.Shared.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.pdb
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Shared\obj\Debug\net10.0\ref\TechMove.Shared.dll
+C:\Users\rockh\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\bin\Debug\net10.0\TechMove.Shared.deps.json
+C:\Users\rockh\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\bin\Debug\net10.0\TechMove.Shared.dll
+C:\Users\rockh\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\bin\Debug\net10.0\TechMove.Shared.pdb
+C:\Users\rockh\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rockh\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.AssemblyInfoInputs.cache
+C:\Users\rockh\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.AssemblyInfo.cs
+C:\Users\rockh\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.csproj.CoreCompileInputs.cache
+C:\Users\rockh\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.sourcelink.json
+C:\Users\rockh\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.dll
+C:\Users\rockh\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\obj\Debug\net10.0\refint\TechMove.Shared.dll
+C:\Users\rockh\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\obj\Debug\net10.0\TechMove.Shared.pdb
+C:\Users\rockh\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Shared\obj\Debug\net10.0\ref\TechMove.Shared.dll

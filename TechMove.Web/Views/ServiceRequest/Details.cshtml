@@ -1,0 +1,69 @@
+﻿@using static TechMove.Shared.EnumValues
+@model TechMove.Shared.Dtos.ServiceRequestDto
+
+
+@{
+    ViewData["Title"] = "Service Request Details";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1>Service Request Details</h1>
+    <a asp-action="Index_ServiceRequest" class="btn btn-secondary">Back to List</a>
+</div>
+
+<div class="card">
+    <div class="card-body">
+        <h5 class="card-title">Reference: @Model.ReferenceNumber</h5>
+
+        <dl class="row">
+            <dt class="col-sm-3">Service Request ID</dt>
+            <dd class="col-sm-9">@Model.ServiceRequestID</dd>
+
+            <dt class="col-sm-3">Client Name</dt>
+            <dd class="col-sm-9">@Model.ClientName</dd>
+
+            <dt class="col-sm-3">Contract ID</dt>
+            <dd class="col-sm-9">@Model.ContractID</dd>
+
+            <dt class="col-sm-3">Description</dt>
+            <dd class="col-sm-9">@Model.Description</dd>
+
+            <dt class="col-sm-3">Cost</dt>
+            <dd class="col-sm-9">@Model.Cost.ToString("R")</dd>
+
+            <dt class="col-sm-3">Status</dt>
+            <dd class="col-sm-9">
+                @if (Model.Status == RequestStatus.Cancelled)
+                {
+                    <span class="badge bg-danger">Cancelled</span>
+                }
+                else if (Model.Status == RequestStatus.Completed)
+                {
+                    <span class="badge bg-success">Completed</span>
+                }
+                else if (Model.Status == RequestStatus.InProgress)
+                {
+                    <span class="badge bg-primary">In Progress</span>
+                }
+                else
+                {
+                    <span class="badge bg-warning">Pending</span>
+                }
+            </dd>
+
+            <dt class="col-sm-3">Requested Date</dt>
+            <dd class="col-sm-9">@Model.RequestedDate.ToString("yyyy-MM-dd HH:mm")</dd>
+
+            <dt class="col-sm-3">Completed Date</dt>
+            <dd class="col-sm-9">@(Model.CompletedDate?.ToString("yyyy-MM-dd") ?? "Not completed")</dd>
+        </dl>
+
+        @if (Model.Status != RequestStatus.Completed && Model.Status != RequestStatus.Cancelled)
+        {
+            <div class="mt-3">
+                <a asp-action="EditRequest" asp-route-id="@Model.ServiceRequestID" class="btn btn-primary">Edit Request</a>
+                <a asp-action="CancelRequest" asp-route-id="@Model.ServiceRequestID" class="btn btn-warning">Cancel Request</a>
+            </div>
+        }
+    </div>
+</div>

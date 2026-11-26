@@ -1,0 +1,25 @@
+@model TechMove.Shared.Dtos.ClientDto
+
+@{
+    ViewData["Title"] = "Remove Client";
+}
+
+<h1>Remove Client</h1>
+
+<h3>Are you sure you want to remove this client?</h3>
+
+<div class="card mb-3">
+    <div class="card-body">
+        <h4 class="card-title">@Model.Name</h4>
+        <p><strong>Email:</strong> @Model.Email</p>
+        <p><strong>Phone:</strong> @Model.Phone</p>
+        <p><strong>Region:</strong> @Model.Region</p>
+        <p><strong>Partnered Since:</strong> @Model.CreatedAt.ToShortDateString()</p>
+    </div>
+</div>
+
+<form asp-action="RemoveClientConfirmed" method="post">
+    <input type="hidden" name="id" value="@Model.ClientID" />
+    <button type="submit" class="btn btn-danger">Remove</button>
+    <a asp-action="Index_Client" class="btn btn-secondary">Cancel</a>
+</form>

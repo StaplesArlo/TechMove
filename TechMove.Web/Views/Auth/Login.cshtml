@@ -1,0 +1,42 @@
+﻿@{
+    ViewData["Title"] = "Login";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-4">
+        <div class="card shadow mt-5">
+            <div class="card-header bg-primary text-white text-center">
+                <h3>TechMove Logistics</h3>
+                <p>Global Logistics Management System</p>
+            </div>
+            <div class="card-body">
+                <form action="/Auth/Login" method="post">
+                    @Html.AntiForgeryToken()
+
+                    <div class="mb-3">
+                        <label class="form-label">Username</label>
+                        <input type="text" name="username" class="form-control" required autofocus />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Password</label>
+                        <input type="password" name="password" class="form-control" required />
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Login</button>
+                </form>
+            </div>
+            <div class="card-footer text-muted text-center">
+                <small>Demo Credentials:</small><br />
+                <small>Admin: <b>admin</b> / <b>pass123</b></small><br />
+                <small>Client: <b>testclient</b> / <b>clientpass</b></small>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        console.log('Login page loaded');
+    </script>
+}   

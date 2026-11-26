@@ -1,0 +1,44 @@
+﻿@model TechMove.Shared.Dtos.UpdateServiceRequestDto
+
+@{
+    ViewData["Title"] = "Edit Service Request";
+    var requestId = ViewBag.RequestId ?? 0;
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h1>Edit Service Request</h1>
+    <a asp-action="Index_ServiceRequest" class="btn btn-secondary">Back to List</a>
+</div>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-body">
+                <form asp-action="EditRequest" method="post">
+                    <input type="hidden" name="id" value="@requestId" />
+
+                    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                    <div class="mb-3">
+                        <label asp-for="Description" class="form-label"></label>
+                        <textarea asp-for="Description" class="form-control" rows="3"></textarea>
+                        <span asp-validation-for="Description" class="text-danger"></span>
+                    </div>
+
+                    <div class="mb-3">
+                        <label asp-for="Cost" class="form-label">Cost (ZAR)</label>
+                        <input asp-for="Cost" class="form-control" type="number" step="0.01" />
+                        <span asp-validation-for="Cost" class="text-danger"></span>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                    <a asp-action="Index_ServiceRequest" class="btn btn-secondary">Cancel</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

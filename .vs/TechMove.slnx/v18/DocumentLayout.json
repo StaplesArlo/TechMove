@@ -1,0 +1,129 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rockh\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AF74ECCB-FE2A-895C-0525-2047D61BEA8F}|TechMove.API\\TechMove.API.csproj|c:\\users\\rockh\\onedrive - advtech ltd\\third year\\3a_prog7311\\prog7311_poe_st10404431\\techmove.api\\models\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AF74ECCB-FE2A-895C-0525-2047D61BEA8F}|TechMove.API\\TechMove.API.csproj|solutionrelative:techmove.api\\models\\contract.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77073E36-E873-753E-FE3E-D15ABCDF0453}|TechMove.Web\\TechMove.Web.csproj|c:\\users\\rockh\\onedrive - advtech ltd\\third year\\3a_prog7311\\prog7311_poe_st10404431\\techmove.web\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{77073E36-E873-753E-FE3E-D15ABCDF0453}|TechMove.Web\\TechMove.Web.csproj|solutionrelative:techmove.web\\views\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77073E36-E873-753E-FE3E-D15ABCDF0453}|TechMove.Web\\TechMove.Web.csproj|c:\\users\\rockh\\onedrive - advtech ltd\\third year\\3a_prog7311\\prog7311_poe_st10404431\\techmove.web\\services\\servicerequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77073E36-E873-753E-FE3E-D15ABCDF0453}|TechMove.Web\\TechMove.Web.csproj|solutionrelative:techmove.web\\services\\servicerequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Contract.cs",
+              "DocumentMoniker": "C:\\Users\\rockh\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.API\\Models\\Contract.cs",
+              "RelativeDocumentMoniker": "TechMove.API\\Models\\Contract.cs",
+              "ToolTip": "C:\\Users\\rockh\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.API\\Models\\Contract.cs",
+              "RelativeToolTip": "TechMove.API\\Models\\Contract.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-15T14:26:56.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\rockh\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.Web\\Views\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "TechMove.Web\\Views\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\rockh\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.Web\\Views\\Auth\\Login.cshtml",
+              "RelativeToolTip": "TechMove.Web\\Views\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABsAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-14T16:40:43.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServiceRequestService.cs",
+              "DocumentMoniker": "C:\\Users\\rockh\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.Web\\Services\\ServiceRequestService.cs",
+              "RelativeDocumentMoniker": "TechMove.Web\\Services\\ServiceRequestService.cs",
+              "ToolTip": "C:\\Users\\rockh\\OneDrive - ADvTECH Ltd\\Third Year\\3A_PROG7311\\PROG7311_POE_ST10404431\\TechMove.Web\\Services\\ServiceRequestService.cs",
+              "RelativeToolTip": "TechMove.Web\\Services\\ServiceRequestService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-14T16:01:04.808Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

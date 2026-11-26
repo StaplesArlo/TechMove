@@ -1,0 +1,63 @@
+﻿@model TechMove.Shared.ViewModels.ContractViewModel
+@using static TechMove.Shared.EnumValues
+
+@{
+    ViewData["Title"] = "Create Contract";
+}
+
+<h1>Create Contract</h1>
+
+<form asp-action="NewContract" method="post" enctype="multipart/form-data">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+    <div class="row">
+        <div class="col-md-6">
+            <h4>Contract Details</h4>
+            <hr />
+            <div class="mb-3">
+                <label asp-for="CreateContract.ClientID" class="form-label">Client</label>
+                <select asp-for="CreateContract.ClientID" class="form-control" asp-items="@ViewData["ClientID"] as SelectList">
+                    <option value="">Select Client</option>
+                </select>
+                <span asp-validation-for="CreateContract.ClientID" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="CreateContract.StartDate" class="form-label"></label>
+                <input asp-for="CreateContract.StartDate" type="date" class="form-control" />
+                <span asp-validation-for="CreateContract.StartDate" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="CreateContract.EndDate" class="form-label"></label>
+                <input asp-for="CreateContract.EndDate" type="date" class="form-control" />
+                <span asp-validation-for="CreateContract.EndDate" class="text-danger"></span>
+            </div>
+
+            <div class="mb-3">
+                <label asp-for="CreateContract.ServiceLevel" class="form-label">Service Level</label>
+                <select asp-for="CreateContract.ServiceLevel" class="form-control" asp-items="Html.GetEnumSelectList<ServiceLevel>()">
+                    <option value="">Select Service Level</option>
+                </select>
+                <span asp-validation-for="CreateContract.ServiceLevel" class="text-danger"></span>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <h4>Agreement Document</h4>
+            <hr />
+            <div class="mb-3">
+                <label class="form-label">Signed Agreement (PDF)</label>
+                <input type="file" name="agreementFile" class="form-control" accept=".pdf" required />
+                <small class="text-muted">Please upload the signed agreement in PDF format</small>
+            </div>
+        </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Create Contract</button>
+    <a asp-action="Index_Contract" class="btn btn-secondary">Cancel</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

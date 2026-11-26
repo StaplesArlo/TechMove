@@ -1,0 +1,59 @@
+﻿@model TechMove.Shared.ViewModels.ContractViewModel
+
+@{
+    ViewData["Title"] = "Sign Contract";
+}
+
+<h1>Sign Contract</h1>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card mb-3">
+            <div class="card-header bg-primary text-white">
+                <h4>Contract #@Model.Contract?.ContractID</h4>
+            </div>
+            <div class="card-body">
+                <p><strong>Client:</strong> @Model.Contract?.ClientName</p>
+                <p><strong>Start Date:</strong> @Model.Contract?.StartDate.ToShortDateString()</p>
+                <p><strong>End Date:</strong> @Model.Contract?.EndDate.ToShortDateString()</p>
+                <p><strong>Service Level:</strong> <span class="badge bg-info">@Model.Contract?.ServiceLevel</span></p>
+                <p><strong>Status:</strong> <span class="badge bg-warning">@Model.Contract?.Status</span></p>
+                <hr />
+                <p>Please follow these steps to sign the contract:</p>
+                <ol>
+                    <li>Download the unsigned agreement</li>
+                    <li>Print, sign, and scan the document</li>
+                    <li>Upload the signed PDF below</li>
+                </ol>
+                @if (!string.IsNullOrEmpty(Model.Contract?.FilePath))
+                {
+                    <a asp-action="DownloadContract" asp-route-id="@Model.Contract?.ContractID" class="btn btn-info">
+                        <i class="bi bi-download"></i> Download Unsigned Agreement
+                    </a>
+                }
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h4>Upload Signed Agreement</h4>
+            </div>
+            <div class="card-body">
+                <form asp-action="SignContract" method="post" enctype="multipart/form-data">
+                    <input type="hidden" name="id" value="@Model.Contract?.ContractID" />
+
+                    <div class="mb-3">
+                        <label class="form-label">Signed PDF File</label>
+                        <input type="file" name="signedFile" class="form-control" accept=".pdf" required />
+                        <small class="text-muted">Please upload the signed PDF document</small>
+                    </div>
+
+                    <button type="submit" class="btn btn-success">
+                        <i class="bi bi-upload"></i> Upload Signed Contract
+                    </button>
+                    <a asp-action="ContractDetails" asp-route-id="@Model.Contract?.ContractID" class="btn btn-secondary">Cancel</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

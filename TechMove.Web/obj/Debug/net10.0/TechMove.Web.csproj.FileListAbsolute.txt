@@ -1,0 +1,478 @@
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\TechMove.API.deps.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\TechMove.API.runtimeconfig.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\efpt.config.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\TechMove.API.staticwebassets.endpoints.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\TechMove.API.exe
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\appsettings.Development.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\appsettings.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\TechMove.Web.staticwebassets.runtime.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\TechMove.Web.staticwebassets.endpoints.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\TechMove.Web.exe
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\TechMove.Web.deps.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\TechMove.Web.runtimeconfig.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\TechMove.Web.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\TechMove.Web.pdb
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Azure.Core.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Azure.Identity.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Humanizer.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\System.ClientModel.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\System.CodeDom.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\TechMove.API.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\TechMove.Shared.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\TechMove.API.pdb
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\TechMove.Shared.pdb
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\TechMove.Web.csproj.AssemblyReference.cache
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\TechMove.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\TechMove.Web.AssemblyInfoInputs.cache
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\TechMove.Web.AssemblyInfo.cs
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\TechMove.Web.csproj.CoreCompileInputs.cache
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\TechMove.Web.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\TechMove.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\TechMove.Web.RazorAssemblyInfo.cache
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\TechMove.Web.RazorAssemblyInfo.cs
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\TechMove.Web.sourcelink.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\scopedcss\bundle\TechMove.Web.styles.css
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\scopedcss\projectbundle\TechMove.Web.bundle.scp.css
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\g78c8b53un-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\g4hz8x4qr8-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\4yndq7nw6z-{0}-agp80tu62r-agp80tu62r.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\k4m2agb1bt-{0}-st1cbwfwo5-st1cbwfwo5.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\4kad2oa94s-{0}-unj9p35syc-unj9p35syc.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\znk85prudd-{0}-5vj65cig9w-5vj65cig9w.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\nko1e0or4b-{0}-q2ku51ktnl-q2ku51ktnl.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\f0kz2e6b05-{0}-2q4vfeazbq-2q4vfeazbq.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\pgl1clxkrs-{0}-n1oizzvkh6-n1oizzvkh6.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\4p6xx89s34-{0}-o371a8zbv2-o371a8zbv2.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\lblz93dwhu-{0}-7na4sro3qu-7na4sro3qu.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\z4503xnmrl-{0}-jeal3x0ldm-jeal3x0ldm.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\e7s9xupoh5-{0}-f8imaxxbri-f8imaxxbri.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\r9opddusnc-{0}-okkk44j0xs-okkk44j0xs.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\wc281kjh0o-{0}-0wve5yxp74-0wve5yxp74.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\8i7gtxoxri-{0}-cwzlr5n8x4-cwzlr5n8x4.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\p290g92v5z-{0}-npxfuf8dg6-npxfuf8dg6.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\ijoplloi9b-{0}-wmug9u23qg-wmug9u23qg.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\e70s8hpp6f-{0}-tey0rigmnh-tey0rigmnh.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\zrb4e2xsrt-{0}-j75batdsum-j75batdsum.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\jk5dj1guwu-{0}-16095smhkz-16095smhkz.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\6o6bg7w2wh-{0}-vy0bq9ydhf-vy0bq9ydhf.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\htela7dieq-{0}-b4skse8du6-b4skse8du6.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\2z3twptvcr-{0}-ab1c3rmv7g-ab1c3rmv7g.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\87fcblbo86-{0}-u3xrusw2ol-u3xrusw2ol.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\ojjyntsq1u-{0}-56d2bn4wt9-56d2bn4wt9.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\y6yfit1s37-{0}-mpyigms19s-mpyigms19s.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\4h4g4xcwro-{0}-73kdqttayv-73kdqttayv.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\q7xneqxf1m-{0}-bpk8xqwxhs-bpk8xqwxhs.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\76ua84f55y-{0}-8inm30yfxf-8inm30yfxf.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\pbbfmhkqjj-{0}-ve6x09088i-ve6x09088i.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\yqasbzv1i7-{0}-4gxs3k148c-4gxs3k148c.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\ibkmhky4qi-{0}-9b9oa1qrmt-9b9oa1qrmt.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\ba9ffl4biw-{0}-fctod5rc9n-fctod5rc9n.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\c2mkksxf0w-{0}-l2av4jpuoj-l2av4jpuoj.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\ltvrpfeisf-{0}-kbynt5jhd9-kbynt5jhd9.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\g6izoc2tmg-{0}-25iw1kog22-25iw1kog22.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\t827jtexa0-{0}-c2nslu3uf3-c2nslu3uf3.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\wfsjo6rscw-{0}-m39kt2b5c9-m39kt2b5c9.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\s4jlsg6b9k-{0}-2lgwfvgpvi-2lgwfvgpvi.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\71zzdwvrwb-{0}-um2aeqy4ik-um2aeqy4ik.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\4vn3tl4i6c-{0}-wsezl0heh6-wsezl0heh6.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\cmou5m0xsd-{0}-o4kw7cc6tf-o4kw7cc6tf.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\qw3v7j85uf-{0}-6ukhryfubh-6ukhryfubh.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\s5cxjjpp7w-{0}-zwph15dxgs-zwph15dxgs.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\vhxizwvfna-{0}-u33ctipx7g-u33ctipx7g.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\d4a803zgfs-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\n1vpmr475h-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\6aej1akrpe-{0}-356vix0kms-356vix0kms.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\ah8lwtyw1q-{0}-ay5nd8zt9x-ay5nd8zt9x.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\p3rxypiuqd-{0}-9oaff4kq20-9oaff4kq20.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\q0gue5nwm7-{0}-pzqfkb6aqo-pzqfkb6aqo.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\cldhu6b4pd-{0}-b7iojwaux1-b7iojwaux1.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\v9wcllwb5n-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\2s1x28oroq-{0}-fwhahm2icz-fwhahm2icz.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\xj2keknbog-{0}-dd6z7egasc-dd6z7egasc.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\8va4p55wwo-{0}-5pze98is44-5pze98is44.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\i9v0mumvag-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\q32qxtkk71-{0}-q668zw8zqz-q668zw8zqz.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\jpby3t1ssp-{0}-q668zw8zqz-q668zw8zqz.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\staticwebassets.development.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\swae.build.ex.cache
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\TechMove.C7031CD0.Up2Date
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\TechMove.Web.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\refint\TechMove.Web.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\TechMove.Web.pdb
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\TechMove.Web.genruntimeconfig.cache
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\ref\TechMove.Web.dll
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\obj\Debug\net10.0\compressed\kp7o144u4z-{0}-p4savopg71-p4savopg71.gz
+C:\Users\Arlo\OneDrive - ADvTECH Ltd\Third Year\3A_PROG7311\PROG7311_POE_ST10404431\TechMove.Web\bin\Debug\net10.0\dotnet-tools.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\dotnet-tools.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\efpt.config.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\TechMove.API.staticwebassets.endpoints.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\appsettings.Development.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\appsettings.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\TechMove.API.deps.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\TechMove.API.runtimeconfig.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\TechMove.API.exe
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\TechMove.Web.staticwebassets.runtime.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\TechMove.Web.staticwebassets.endpoints.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\TechMove.Web.exe
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\TechMove.Web.deps.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\TechMove.Web.runtimeconfig.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\TechMove.Web.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\TechMove.Web.pdb
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Azure.Core.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Azure.Identity.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Humanizer.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.Bcl.Cryptography.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.Build.Framework.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.ExternalAccess.RazorCompiler.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.Data.SqlClient.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Design.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.Extensions.DependencyModel.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.Identity.Client.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Logging.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.IdentityModel.Tokens.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.OpenApi.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.SqlServer.Server.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Mono.TextTemplating.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\System.ClientModel.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\System.CodeDom.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\System.Composition.AttributedModel.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\System.Composition.Convention.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\System.Composition.Hosting.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\System.Composition.Runtime.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\System.Composition.TypedParts.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\System.Configuration.ConfigurationManager.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\System.Memory.Data.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\System.Security.Cryptography.ProtectedData.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\de\Microsoft.Data.SqlClient.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\es\Microsoft.Data.SqlClient.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\it\Microsoft.Data.SqlClient.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\runtimes\unix\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\runtimes\win\lib\net9.0\Microsoft.Data.SqlClient.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\TechMove.API.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\TechMove.Shared.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\TechMove.API.pdb
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\bin\Debug\net10.0\TechMove.Shared.pdb
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\TechMove.Web.csproj.AssemblyReference.cache
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\TechMove.Web.GeneratedMSBuildEditorConfig.editorconfig
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\TechMove.Web.AssemblyInfoInputs.cache
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\TechMove.Web.AssemblyInfo.cs
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\TechMove.Web.csproj.CoreCompileInputs.cache
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\TechMove.Web.MvcApplicationPartsAssemblyInfo.cs
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\TechMove.Web.MvcApplicationPartsAssemblyInfo.cache
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\TechMove.Web.RazorAssemblyInfo.cache
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\TechMove.Web.RazorAssemblyInfo.cs
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\TechMove.Web.sourcelink.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\rjimswa.dswa.cache.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\scopedcss\bundle\TechMove.Web.styles.css
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\scopedcss\projectbundle\TechMove.Web.bundle.scp.css
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\kp7o144u4z-{0}-p4savopg71-p4savopg71.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\g78c8b53un-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\g4hz8x4qr8-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\4yndq7nw6z-{0}-nakmwdwsxp-nakmwdwsxp.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\k4m2agb1bt-{0}-st1cbwfwo5-st1cbwfwo5.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\4kad2oa94s-{0}-5p029spbuu-5p029spbuu.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\znk85prudd-{0}-5vj65cig9w-5vj65cig9w.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\nko1e0or4b-{0}-e6q6xbwqzk-e6q6xbwqzk.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\f0kz2e6b05-{0}-2q4vfeazbq-2q4vfeazbq.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\pgl1clxkrs-{0}-dy6jgresuo-dy6jgresuo.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\4p6xx89s34-{0}-o371a8zbv2-o371a8zbv2.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\lblz93dwhu-{0}-mk8rdyw69w-mk8rdyw69w.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\z4503xnmrl-{0}-jeal3x0ldm-jeal3x0ldm.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\e7s9xupoh5-{0}-z7kmom2977-z7kmom2977.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\r9opddusnc-{0}-okkk44j0xs-okkk44j0xs.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\wc281kjh0o-{0}-97yrjpyf9r-97yrjpyf9r.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\8i7gtxoxri-{0}-cwzlr5n8x4-cwzlr5n8x4.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\p290g92v5z-{0}-y53cy5s2zj-y53cy5s2zj.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\ijoplloi9b-{0}-wmug9u23qg-wmug9u23qg.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\e70s8hpp6f-{0}-z9shlbduue-z9shlbduue.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\zrb4e2xsrt-{0}-j75batdsum-j75batdsum.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\jk5dj1guwu-{0}-2yn17lgxub-2yn17lgxub.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\6o6bg7w2wh-{0}-vy0bq9ydhf-vy0bq9ydhf.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\htela7dieq-{0}-ophe14yye5-ophe14yye5.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\2z3twptvcr-{0}-ab1c3rmv7g-ab1c3rmv7g.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\87fcblbo86-{0}-ik6i2hrs65-ik6i2hrs65.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\ojjyntsq1u-{0}-56d2bn4wt9-56d2bn4wt9.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\y6yfit1s37-{0}-ozu22stjof-ozu22stjof.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\4h4g4xcwro-{0}-73kdqttayv-73kdqttayv.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\q7xneqxf1m-{0}-6gzpyzhau4-6gzpyzhau4.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\76ua84f55y-{0}-8inm30yfxf-8inm30yfxf.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\pbbfmhkqjj-{0}-gjcw7pocpk-gjcw7pocpk.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\yqasbzv1i7-{0}-4gxs3k148c-4gxs3k148c.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\ibkmhky4qi-{0}-6l4ir0ityv-6l4ir0ityv.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\ba9ffl4biw-{0}-fctod5rc9n-fctod5rc9n.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\c2mkksxf0w-{0}-f6zq8v6eb3-f6zq8v6eb3.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\ltvrpfeisf-{0}-kbynt5jhd9-kbynt5jhd9.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\g6izoc2tmg-{0}-89qbw8ngem-89qbw8ngem.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\t827jtexa0-{0}-c2nslu3uf3-c2nslu3uf3.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\wfsjo6rscw-{0}-n5w6o92d9r-n5w6o92d9r.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\s4jlsg6b9k-{0}-2lgwfvgpvi-2lgwfvgpvi.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\71zzdwvrwb-{0}-jqwzsa9uv6-jqwzsa9uv6.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\4vn3tl4i6c-{0}-wsezl0heh6-wsezl0heh6.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\cmou5m0xsd-{0}-1piudyfv7h-1piudyfv7h.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\qw3v7j85uf-{0}-6ukhryfubh-6ukhryfubh.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\s5cxjjpp7w-{0}-4908xmbfjr-4908xmbfjr.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\vhxizwvfna-{0}-u33ctipx7g-u33ctipx7g.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\d4a803zgfs-{0}-03hjc8e09r-03hjc8e09r.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\n1vpmr475h-{0}-48y08845bh-48y08845bh.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\6aej1akrpe-{0}-356vix0kms-356vix0kms.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\ah8lwtyw1q-{0}-ay5nd8zt9x-ay5nd8zt9x.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\p3rxypiuqd-{0}-9oaff4kq20-9oaff4kq20.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\q0gue5nwm7-{0}-6d0lkjaslc-6d0lkjaslc.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\cldhu6b4pd-{0}-l1zq2mitth-l1zq2mitth.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\v9wcllwb5n-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\2s1x28oroq-{0}-7s2n0ol71w-7s2n0ol71w.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\xj2keknbog-{0}-ehgnz7f14e-ehgnz7f14e.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\8va4p55wwo-{0}-5pze98is44-5pze98is44.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\i9v0mumvag-{0}-mlv21k5csn-mlv21k5csn.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\q32qxtkk71-{0}-q668zw8zqz-q668zw8zqz.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\compressed\jpby3t1ssp-{0}-q668zw8zqz-q668zw8zqz.gz
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\staticwebassets.build.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\staticwebassets.build.json.cache
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\staticwebassets.development.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\staticwebassets.build.endpoints.json
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\swae.build.ex.cache
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\TechMove.C7031CD0.Up2Date
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\TechMove.Web.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\refint\TechMove.Web.dll
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\TechMove.Web.pdb
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\TechMove.Web.genruntimeconfig.cache
+C:\Documents\gr2-poe-submission-StaplesArlo\TechMove.Web\obj\Debug\net10.0\ref\TechMove.Web.dll

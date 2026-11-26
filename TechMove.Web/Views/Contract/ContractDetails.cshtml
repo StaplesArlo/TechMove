@@ -1,0 +1,73 @@
+﻿@model TechMove.Shared.ViewModels.ContractViewModel
+
+@{
+    ViewData["Title"] = "Contract Details";
+}
+
+<h1>Contract Details</h1>
+
+<div>
+    <dl class="row">
+        <dt class="col-sm-2">Contract ID</dt>
+        <dd class="col-sm-10">@Model.Contract?.ContractID</dd>
+
+        <dt class="col-sm-2">Client</dt>
+        <dd class="col-sm-10">@Model.Contract?.ClientName</dd>
+
+        <dt class="col-sm-2">Start Date</dt>
+        <dd class="col-sm-10">@Model.Contract?.StartDate.ToShortDateString()</dd>
+
+        <dt class="col-sm-2">End Date</dt>
+        <dd class="col-sm-10">@Model.Contract?.EndDate.ToShortDateString()</dd>
+
+        <dt class="col-sm-2">Status</dt>
+        <dd class="col-sm-10">
+            @if (Model.Contract?.Status.ToString() == "Active")
+            {
+                <span class="badge bg-success">Active</span>
+            }
+            else if (Model.Contract?.Status.ToString() == "Expired")
+            {
+                <span class="badge bg-danger">Expired</span>
+            }
+            else if (Model.Contract?.Status.ToString() == "OnHold")
+            {
+                <span class="badge bg-warning">On Hold</span>
+            }
+            else
+            {
+                <span class="badge bg-secondary">Draft</span>
+            }
+        </dd>
+
+        <dt class="col-sm-2">Service Level</dt>
+        <dd class="col-sm-10"><span class="badge bg-info">@Model.Contract?.ServiceLevel</span></dd>
+
+        <dt class="col-sm-2">Agreement</dt>
+        <dd class="col-sm-10">
+            @if (!string.IsNullOrEmpty(Model.Contract?.FilePath))
+            {
+                <a asp-action="DownloadContract" asp-route-id="@Model.Contract?.ContractID" class="btn btn-sm btn-info">
+                    <i class="bi bi-download"></i> Download PDF
+                </a>
+            }
+            else
+            {
+                <span class="text-muted">No agreement uploaded</span>
+            }
+        </dd>
+
+        <dt class="col-sm-2">Upload Date</dt>
+        <dd class="col-sm-10">@Model.Contract?.UploadDate.ToShortDateString()</dd>
+    </dl>
+</div>
+
+<div class="mt-3">
+    @if (!Model.IsAdmin && Model.Contract?.Status.ToString() == "Draft")
+    {
+        <a asp-action="SignContract" asp-route-id="@Model.Contract?.ContractID" class="btn btn-success">
+            <i class="bi bi-pencil"></i> Sign Contract
+        </a>
+    }
+    <a asp-action="Index_Contract" class="btn btn-secondary">Back to List</a>
+</div>

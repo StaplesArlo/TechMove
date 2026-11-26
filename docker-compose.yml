@@ -1,0 +1,55 @@
+version: '3.8'
+
+services:
+  sql-server-db:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: techmove_sql
+    environment:
+      - ACCEPT_EULA=Y
+      - SA_PASSWORD=YourStrong!Passw0rd
+      - MSSQL_PID=Express
+    ports:
+      - "1433:1433"
+    volumes:
+      - sql_data:/var/opt/mssql
+    networks:
+      - techmove_network
+
+  techmove-backend-api:
+    build:
+      context: .
+      dockerfile: TechMove.API/Dockerfile
+    container_name: techmove_api
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:80
+      - ConnectionStrings__DBConnection=Server=sql-server-db;Database=TechMoveDB;User Id=sa;Password=YourStrong!Passw0rd;TrustServerCertificate=True;
+    ports:
+      - "7233:80"
+    depends_on:
+      - sql-server-db
+    networks:
+      - techmove_network
+
+  techmove-frontend-web:
+    build:
+      context: .
+      dockerfile: TechMove.Web/Dockerfile
+    container_name: techmove_web
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:80
+      - ApiSettings__BaseUrl=http://techmove-backend-api
+    ports:
+      - "7243:80"
+    depends_on:
+      - techmove-backend-api
+    networks:
+      - techmove_network
+
+volumes:
+  sql_data:
+
+networks:
+  techmove_network:
+    driver: bridge

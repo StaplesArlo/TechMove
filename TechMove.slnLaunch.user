@@ -1,0 +1,17 @@
+[
+  {
+    "Name": "Api.Web",
+    "Projects": [
+      {
+        "Path": "TechMove.API\\TechMove.API.csproj",
+        "Action": "StartWithoutDebugging",
+        "DebugTarget": "https"
+      },
+      {
+        "Path": "TechMove.Web\\TechMove.Web.csproj",
+        "Action": "StartWithoutDebugging",
+        "DebugTarget": "https"
+      }
+    ]
+  }
+]
